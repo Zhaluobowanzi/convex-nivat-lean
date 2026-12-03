@@ -2,6 +2,8 @@
 
 [中文](README.md) · **English**
 
+**Update (2026-12-03):** In a subsequent literature search, we found that Guancheng Pan had made public a proof of the convex Nivat conjecture and its Lean formalization on October 1, 2026. A comparison reveals distinct proof strategies: Pan's proof uses star configurations, annihilators, and zonotope-based counting arguments, whereas ours follows Ho's proof framework, extending his counting lemma and inductive argument to general lattice-convex windows through row-wise endpoint non-cancellation and lattice-convex window erosion. [Paper](https://aixiv.online/abs/2610.01298) · [GitHub](https://github.com/Ephemeral6/convex-nivat-star-configurations)
+
 ## How this got started
 
 *I dictated this opening, and GPT put it into words.*
