@@ -2,6 +2,8 @@
 
 **中文** · [English](README.en.md)
 
+**2026-12-03 信息更新：** 我们在后续文献检索中发现，Guancheng Pan 已于 2026 年 10 月 1 日公布了凸窗口 Nivat 猜想的证明及其 Lean 形式化。对比后发现，两者采用了不同的证明路线：Pan 的证明基于星形构型（star configurations）、零化子与 zonotope 的计数论证，而我们的证明沿用 Ho 的矩形窗口证明框架，通过逐行端点不抵消与格凸窗口腐蚀，将其计数引理及归纳论证推广至一般格凸窗口。[论文](https://aixiv.online/abs/2610.01298) · [GitHub](https://github.com/Ephemeral6/convex-nivat-star-configurations)
+
 ## 事情是这么开始的
 
 *这段开场白，我口述，GPT 执笔。*
